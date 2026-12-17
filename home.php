@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="icon" href="recorces\icons\home.png" />
+    <link rel="icon" href="resources\icons\home.png" />
     <title>| New Tech</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
@@ -27,7 +27,7 @@
             <!--search-->
             <div class="col-12">
                 <div class="row justify-content-center mt-md-3 mx-4">
-                    <img src="recorces\ntlogo.png" class="col-12 col-md-2 rounded float-start mx-1 mx-lg-4"
+                    <img src="resources\ntlogo.png" class="col-12 col-md-2 rounded float-start mx-1 mx-lg-4"
                         style="height:90px; width:160px;">
                     <div class="container-fluid col-12 col-md-4 mt-md-4">
                         <form class="d-flex" role="search">
@@ -68,13 +68,13 @@
                                 </div>
                                 <div class="carousel-inner">
                                     <div class="carousel-item active">
-                                        <img src="recorces\sliding\shopping.jpeg" class="d-block col-12 sliding" />
+                                        <img src="resources\sliding\shopping.jpeg" class="d-block col-12 sliding" />
                                     </div>
                                     <div class="carousel-item">
-                                        <img src="recorces\sliding\easypay.jpeg" class="d-block col-12 sliding" />
+                                        <img src="resources\sliding\easypay.jpeg" class="d-block col-12 sliding" />
                                     </div>
                                     <div class="carousel-item">
-                                        <img src="recorces\sliding\items.jpeg" class="d-block col-12 poster sliding" />
+                                        <img src="resources\sliding\items.jpeg" class="d-block col-12 poster sliding" />
                                     </div>
                                 </div>
                                 <button class="carousel-control-prev" type="button"
@@ -109,7 +109,7 @@
                                 <div class="row justify-content-center gap-2">
 
                                     <div class="card col-6 col-lg-2 mt-2 mb-2 bg-black" style="width: 15rem;">
-                                        <img src="recorces\products\huawei y7a phone.jpeg"
+                                        <img src="resources\products\huawei y7a phone.jpeg"
                                             class="card-img-top img-thumbnail mt-2" style="height: 180px;" />
                                         <div class="card-body ms-0 m-0 text-center">
                                             <h5 class="card-title fs-6 fw-bold text-light">Huawei y7a Smart Phone
@@ -129,7 +129,7 @@
                                     </div>
 
                                     <div class="card col-6 col-lg-2 mt-2 mb-2 bg-black" style="width: 15rem;">
-                                        <img src="recorces\products\Lenovo QE03 Neckband Bluetooth Earphone.jpg"
+                                        <img src="resources\products\Lenovo QE03 Neckband Bluetooth Earphone.jpg"
                                             class="card-img-top img-thumbnail mt-2" style="height: 180px;" />
                                         <div class="card-body ms-0 m-0 text-center">
                                             <h5 class="card-title fs-6 fw-bold text-light">Lenovo QE03 Neckband
@@ -153,7 +153,7 @@
                                     </div>
 
                                     <div class="card col-6 col-lg-2 mt-2 mb-2 bg-black" style="width: 15rem;">
-                                        <img src="recorces\products\Smart Watch DZ09.jpeg"
+                                        <img src="resources\products\Smart Watch DZ09.jpeg"
                                             class="card-img-top img-thumbnail mt-2" style="height: 180px;" />
                                         <div class="card-body ms-0 m-0 text-center">
                                             <h5 class="card-title fs-6 fw-bold text-light">Smart Watch DZ09<span
@@ -173,7 +173,7 @@
                                     </div>
 
                                     <div class="card col-6 col-lg-2 mt-2 mb-2 bg-black" style="width: 15rem;">
-                                        <img src="recorces\products\Samsung Galaxy Z flip 4 Phone.jpeg"
+                                        <img src="resources\products\Samsung Galaxy Z flip 4 Phone.jpeg"
                                             class="card-img-top img-thumbnail mt-2" style="height: 180px;" />
                                         <div class="card-body ms-0 m-0 text-center">
                                             <h5 class="card-title fs-6 fw-bold text-light">Samsung Galaxy Z Flip4 Smart
