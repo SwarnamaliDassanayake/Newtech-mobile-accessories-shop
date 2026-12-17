@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="icon" href="recorces\icons\advanced-search.png" />
+    <link rel="icon" href="resources\icons\advanced-search.png" />
     <title>| New Tech</title>
 
     <link rel="stylesheet" href="bootstrap.css" />
@@ -28,7 +28,7 @@
             <!--logo & topic-->
             <div class="col-12">
                 <div class="row justify-content-center mt-md-3 mx-4 offset-md-1">
-                    <img src="recorces\ntlogo.png" class="col-12 col-md-2 rounded float-start mx-1 mx-lg-4"
+                    <img src="resources\ntlogo.png" class="col-12 col-md-2 rounded float-start mx-1 mx-lg-4"
                         style="height:90px; width:160px;">
                     <div class="mt-md-3 text-center text-md-start col-12 col-md-6 offset-md-2 offset-lg-1">
                         <p class="fs-1 text3 advancedSearch">Advanced Search</p>
@@ -159,7 +159,7 @@
                     <div class="offset-md-1 col-12 col-md-10 text-center">
                         <div class="row" id="view_area">
                         <div class="col-12 mx-auto mt-2">
-                            <img src="recorces\icons\search.png" class="rounded mx-auto d-block mt-2" style="height: 13; width: 15rem;">
+                            <img src="resources\icons\search.png" class="rounded mx-auto d-block mt-2" style="height: 13; width: 15rem;">
                         </div>
                             <div class="offset-3 col-6 mt-3 mb-5">
                                 <label class="form-label fs-2 fw-bold text2 text-light">No Items Searched Yet.</label>
