@@ -1,5 +1,5 @@
 .background {
-    background-image: url("recorces/background.jpg");
+    background-image: url("resources/background.jpg");
     background-size: contain;
     background-repeat: repeat-y;
     overflow-x: hidden;
@@ -7,7 +7,7 @@
 }
 
 .background2 {
-    background-image: url("recorces/background2.jpg");
+    background-image: url("resources/background2.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     overflow-x: hidden;
@@ -15,7 +15,7 @@
 }
 
 .background3 {
-    background-image: url("recorces/background3.jpg");
+    background-image: url("resources/background3.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     overflow-x: hidden;
