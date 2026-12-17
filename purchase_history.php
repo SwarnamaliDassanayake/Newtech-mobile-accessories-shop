@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="icon" href="recorces\icons\purchase_history.png" />
+    <link rel="icon" href="resources\icons\purchase_history.png" />
     <title>| New Tech</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
@@ -74,7 +74,7 @@
                                         <div class="card mx-0 mx-md-3 my-3" style="max-width: 500px;">
                                             <div class="row g-0">
                                                 <div class="col-md-4">
-                                                    <img src="recorces\products\Lenovo QE03 Neckband Bluetooth Earphone.jpg"
+                                                    <img src="resources\products\Lenovo QE03 Neckband Bluetooth Earphone.jpg"
                                                         class="img-fluid rounded-start" />
                                                 </div>
                                                 <div class="col-md-8">
@@ -120,7 +120,7 @@
                                         <div class="card mx-0 mx-md-3 my-3" style="max-width: 500px;">
                                             <div class="row g-0">
                                                 <div class="col-md-4">
-                                                    <img src="recorces\products\Dell XPS 13 Laptop.jpeg"
+                                                    <img src="resources\products\Dell XPS 13 Laptop.jpeg"
                                                         class="img-fluid rounded-start" />
                                                 </div>
                                                 <div class="col-md-8">
