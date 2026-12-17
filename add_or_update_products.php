@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="icon" href="recorces\icons\newtech.png" />
+    <link rel="icon" href="resources\icons\newtech.png" />
     <title>| Updte Products</title>
 
     <link rel="stylesheet" href="bootstrap.css" />
@@ -292,15 +292,15 @@
 
                                         <div class="row">
                                             <div class="col-4 border border-warning rounded">
-                                                <img src=" recorces\icons\box.png" class="img-fluid"
+                                                <img src=" resources\icons\box.png" class="img-fluid"
                                                     style="width: 200px;" id="image" />
                                             </div>
                                             <div class="col-4 border border-warning rounded">
-                                                <img src="recorces\icons\box.png" class="img-fluid"
+                                                <img src="resources\icons\box.png" class="img-fluid"
                                                     style="width: 200px;" id="image2" />
                                             </div>
                                             <div class="col-4 border border-warning  rounded">
-                                                <img src="recorces\icons\box.png" class="img-fluid"
+                                                <img src="resources\icons\box.png" class="img-fluid"
                                                     style="width: 200px;" id="image3" />
                                             </div>
                                         </div>
