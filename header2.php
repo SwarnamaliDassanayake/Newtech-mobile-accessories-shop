@@ -7,7 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
 
-    <link rel="icon" href="recorces\icons\newtech.png" />
+    <link rel="icon" href="resources\icons\newtech.png" />
     <title></title>
 
     <link rel="stylesheet" href="bootstrap.min.css">
@@ -40,10 +40,10 @@
                             <i class="bi bi-x-lg"></i>
                         </button>
                         <div class="row justify-content-center mt-md-3 mx-4">
-                            <img src="recorces\ntlogo.png" class="col-12 col-md-2 rounded float-start mx-1 mx-lg-4"
+                            <img src="resources\ntlogo.png" class="col-12 col-md-2 rounded float-start mx-1 mx-lg-4"
                                 style="height:90px; width:160px;">
                             <h5 class="text4 fs-1 text-warning">
-                                <img src="recorces\icons\dashboard.png"
+                                <img src="resources\icons\dashboard.png"
                                     class="col-12 col-md-2 rounded float-start mx-1 mx-lg-4"
                                     style="height:35px; width:35px;">
                                 Dashboard
@@ -79,7 +79,7 @@
 
             <!--bottom content-->
             <div class="offset-md-1">
-                <img src="recorces\ntlogo.png" class="col-12 col-md-2 rounded d-block mx-1 mx-lg-4"
+                <img src="resources\ntlogo.png" class="col-12 col-md-2 rounded d-block mx-1 mx-lg-4"
                     style="height:55px; width:100px;">
             </div>
 
