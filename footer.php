@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <link rel="icon" href="recorces\icons\newtech.png" />
+    <link rel="icon" href="resources\icons\newtech.png" />
     <title></title>
 
     <link rel="stylesheet" href="bootstrap.css" />
