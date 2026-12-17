@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
 
-    <link rel="icon" href="recorces\icons\newtech.png" />
+    <link rel="icon" href="resources\icons\newtech.png" />
     <title>| Manage Products</title>
 
     <link rel="stylesheet" href="bootstrap.min.css">
@@ -74,7 +74,7 @@
                                     style="max-width: 200px; max-height: 200px;">
                                     <div class="row g-0">
                                         <div class="col-md-4">
-                                            <img src="recorces\products\huawei y7a phone.jpeg"
+                                            <img src="resources\products\huawei y7a phone.jpeg"
                                                 class="img-fluid rounded-center" />
                                         </div>
 
@@ -118,7 +118,7 @@
                                         style="max-width: 200px; max-height: 200px;">
                                         <div class="row g-0">
                                             <div class="col-md-4">
-                                                <img src="recorces\products\Dell XPS 13 Laptop.jpeg"
+                                                <img src="resources\products\Dell XPS 13 Laptop.jpeg"
                                                     class="img-fluid rounded-center" />
                                             </div>
 
@@ -163,7 +163,7 @@
                                         style="max-width: 200px; max-height: 200px;">
                                         <div class="row g-0">
                                             <div class="col-md-4">
-                                                <img src="recorces\products\Sony Cyber-shot DSC-W830.jpg"
+                                                <img src="resources\products\Sony Cyber-shot DSC-W830.jpg"
                                                     class="img-fluid rounded-center" />
                                             </div>
 
