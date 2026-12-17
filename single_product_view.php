@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="icon" href="recorces\icons\buy.png" />
+    <link rel="icon" href="resources\icons\buy.png" />
     <title>| New Tech</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
@@ -27,7 +27,7 @@
             <div class="col-12 col-md-10 border border-primary rounded bg-black offset-md-1">
                 <a class="text-info text3 text-center nav-link fs-4" href="home.php">New Tech</a>
             </div>
-            <img src="recorces\products\rii mini keyboard.jpg" class="card-img-top img-thumbnail mt-2 rounded mx-auto d-block"
+            <img src="resources\products\rii mini keyboard.jpg" class="card-img-top img-thumbnail mt-2 rounded mx-auto d-block"
                 style="height: 300px; width: 300px;" />
             <div class="col-12 col-lg-11">
                 <div class="card-body mt-1">
