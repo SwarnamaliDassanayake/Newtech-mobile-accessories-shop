@@ -1,0 +1,107 @@
+.background {
+    background-image: url("recorces/background.jpg");
+    background-size: contain;
+    background-repeat: repeat-y;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+.background2 {
+    background-image: url("recorces/background2.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+.background3 {
+    background-image: url("recorces/background3.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+.text1 {
+    font-family: "youthtouch";
+    font-weight: bolder;
+    color: rgb(123, 43, 150);
+}
+
+.text2{
+    font-family: "coopbl";
+}
+
+.text3 {
+    font-family:"forte"; 
+}
+
+.text4 {
+    font-family:"SweetCherry"; 
+}
+
+.sliding{
+    height: 350px;
+    background-repeat: no-repeat;
+}
+
+.advancedSearch{
+    color: rgb(148, 21, 21);
+}
+
+
+/* break points */
+@media (min-width: 0px) {
+    .headerbackground {
+        background-color: rgb(57, 159, 89);
+        height: min-content;
+    }
+
+    .headerbackground2 {
+        background-color: rgb(219, 137, 14);
+        height: min-content;
+    }
+}
+
+@media (min-width: 768px) {
+    .headerbackground {
+        background-color: rgba(99, 114, 227, 0.975);
+    }
+
+    .background {
+        background-size: cover;
+        background-repeat: no-repeat;
+        overflow-x: hidden;
+        overflow-y: scroll;
+    }
+}
+
+@media (min-width: 992px) {
+    .headerbackground {
+        background-color: rgba(130, 26, 73, 0.998);
+    }
+}
+
+/* font families*/
+@font-face {
+    font-family: "youthtouch";
+    src: url("font/YouthTouchDemoRegular-4VwY.ttf");
+}
+
+@font-face {
+    font-family: "coopbl";
+    src: url("font/COOPBL.TTF");
+}
+
+@font-face {
+    font-family: "forte";
+    src: url("font/FORTE.TTF");
+}
+
+@font-face {
+    font-family: "SweetCherry";
+    src: url("font/SweetCherryFree-K7MZo.ttf");
+}
+
+
+
