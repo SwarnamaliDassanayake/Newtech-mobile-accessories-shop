@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="icon" href="recorces\icons\newtech.png" />
+    <link rel="icon" href="resources\icons\newtech.png" />
     <title>| Login</title>
     
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
@@ -23,7 +23,7 @@
             <!-- Welcome header -->
             <section class="welcome p-2">
                 <div class="container-lg text-center">
-                    <img src="recorces\newtechlogo.png" class="mx-auto d-grid img-fluid p-4 rounded">
+                    <img src="resources\newtechlogo.png" class="mx-auto d-grid img-fluid p-4 rounded">
                     <h1 class="text1 fs-1">Welcome to New Tech</h1>
                 </div>
             </section>
