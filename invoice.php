@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="icon" href="recorces\icons\receipt.png" />
+    <link rel="icon" href="resources\icons\receipt.png" />
     <title>| New Tech</title>
 
 
@@ -49,7 +49,7 @@
                             <div class="col-6">
                                 <div class="row">
                                     <div class="col-12">
-                                        <img src="recorces\ntlogo.png" class="rounded float-start"
+                                        <img src="resources\ntlogo.png" class="rounded float-start"
                                             style="height:60px; width:100px;">
                                     </div>
                                     <div class="col-12 fw-bold text-start mb-2">
