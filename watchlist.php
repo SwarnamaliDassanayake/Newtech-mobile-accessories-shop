@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="icon" href="recorces\icons\wishlist.png" />
+    <link rel="icon" href="resources\icons\wishlist.png" />
     <title>| New Tech</title>
 
     <link rel="stylesheet" href="bootstrap.css" />
@@ -65,7 +65,7 @@
                         id="fullviwe">
                         <div class="row g-0">
                             <div class="col-md-4 mt-2 mb-1">
-                                <img src="recorces\products\huawei y7a phone.jpeg"
+                                <img src="resources\products\huawei y7a phone.jpeg"
                                     class="img-fluid rounded-center bg-warning rounded item1" style="height: 13rem;" />
                             </div>
                             <div class="col-md-7">
@@ -103,7 +103,7 @@
                 <div class="col-12 border border-danger mb-3 border-1 d-none" id="emptyviwe">
                     <div class="row">
                         <div class="col-12 mx-auto mt-2">
-                            <img src="recorces\icons\addwishlist.png" class="rounded mx-auto d-block">
+                            <img src="resources\icons\addwishlist.png" class="rounded mx-auto d-block">
                         </div>
                         <div class="col-12 text-center mt-1">
                             <label class="form-label fs-2 fw-bold text2">You have no items in your Watchlist
