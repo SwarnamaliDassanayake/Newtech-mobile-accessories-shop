@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <link rel="icon" href="recorces\icons\newtech.png" class="icon" />
+    <link rel="icon" href="resources\icons\newtech.png" class="icon" />
     <title>| Register</title>
     
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
@@ -22,7 +22,7 @@
             <!-- Welcome -->
             <section class="welcome">
                 <div class="text-center container-lg">
-                    <img src="recorces\newtechlogo.png" class="mx-auto d-grid img-fluid p-4">
+                    <img src="resources\newtechlogo.png" class="mx-auto d-grid img-fluid p-4">
                     <h1 class="text1">Welcome to New Tech</h1>
                 </div>
             </section>
