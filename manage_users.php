@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
 
-    <link rel="icon" href="recorces\icons\newtech.png" />
+    <link rel="icon" href="resources\icons\newtech.png" />
     <title>| Manage Users</title>
 
     <link rel="stylesheet" href="bootstrap.min.css">
@@ -76,7 +76,7 @@
                                     style="max-width: 200px; max-height: 200px;">
                                     <div class="row g-0">
                                         <div class="col-md-4">
-                                            <img src="recorces\icons\user-profile.svg"
+                                            <img src="resources\icons\user-profile.svg"
                                                 class="img-fluid rounded-center" />
                                         </div>
 
@@ -120,7 +120,7 @@
                                         style="max-width: 200px; max-height: 200px;">
                                         <div class="row g-0">
                                             <div class="col-md-4">
-                                                <img src="recorces\icons\user-profile.svg"
+                                                <img src="resources\icons\user-profile.svg"
                                                     class="img-fluid rounded-center" />
                                             </div>
 
@@ -165,7 +165,7 @@
                                         style="max-width: 200px; max-height: 200px;">
                                         <div class="row g-0">
                                             <div class="col-md-4">
-                                                <img src="recorces\icons\user-profile.svg"
+                                                <img src="resources\icons\user-profile.svg"
                                                     class="img-fluid rounded-center" />
                                             </div>
 
