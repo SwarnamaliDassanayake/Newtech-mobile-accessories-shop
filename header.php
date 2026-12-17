@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <link rel="icon" href="recorces\icons\newtech.png" />
+    <link rel="icon" href="resources\icons\newtech.png" />
     <title></title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -22,7 +22,7 @@
         <div class="container-fluid headerbackground">
             <!--profile-->
             <a class="navbar-brand mx-md-2 mx-lg-3" href="#">
-                <img src="recorces\icons\user-profile.svg" width="30px" height="30px" class="rounded-circle" />
+                <img src="resources\icons\user-profile.svg" width="30px" height="30px" class="rounded-circle" />
                 <span class="header col-3 gap-1 text-light p-1 fs-5 text3">Name</span>
             </a>
             <!--/profile-->
