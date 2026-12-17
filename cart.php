@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="icon" href="recorces\icons\cart.png" />
+    <link rel="icon" href="resources\icons\cart.png" />
     <title>| New Tech</title>
 
     <link rel="stylesheet" href="bootstrap.css" />
@@ -68,7 +68,7 @@
                         id="fullviwe">
                         <div class="row g-0">
                             <div class="col-md-4 mt-2 mb-1">
-                                <img src="recorces\products\Sony Cyber-shot DSC-W830.jpg"
+                                <img src="resources\products\Sony Cyber-shot DSC-W830.jpg"
                                     class="img-fluid rounded-center bg-warning rounded item1" style="height: 13rem;" />
                             </div>
                             <div class="col-md-7">
@@ -104,7 +104,7 @@
                 <div class="col-12 border border-danger mb-3 border-1 d-none" id="emptyviwe">
                     <div class="row">
                         <div class="col-12 mx-auto mt-2">
-                            <img src="recorces\icons\add-cart.png" class="rounded mx-auto d-block" style="width: 350px;">
+                            <img src="resources\icons\add-cart.png" class="rounded mx-auto d-block" style="width: 350px;">
                         </div>
                         <div class="col-12 text-center mt-1">
                             <label class="form-label fs-2 fw-bold text2">You have no items in your cart
